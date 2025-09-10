@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Clone</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Navigation Bar -->
+            <nav class="navbar">
+                <div class="nav-left">
+                    <button id="menu-btn">&#9776;</button>
+                    <h2>🐦 Twitter Clone</h2>
+                </div>
+                <div class="nav-right">
+                    <button id="dark-mode-toggle">🌙</button>
+                    <span id="username">👤 Guest</span>
+                    <button class="logout-btn">Logout</button>
+                </div>
+            </nav>
+            <!-- Sidebar -->
+        <div class="sidebar" id="sidebar">
+            <button id="close-btn" class="close-btn">✖</button>
+            <div class="profile">
+                <img src="static/user.png" alt="Profile Pic">
+                <h3 id="profile-name">Lucky</h3>
+                <p>lucky10@gmail.com</p>
+            </div>
+            <ul>
+                <li><a href="#">🏠 Home</a></li>
+                <li><a href="#">👤 Profile</a></li>
+                <li><a href="#">🚪 Logout</a></li>
+            </ul>
+        </div>
+            
+            <!-- Tweet Box -->
+            <div class="tweet-box">
+                <textarea id="tweet-input" placeholder="What's happening?" maxlength="280"></textarea>
+                <button id="tweet-btn">Tweet</button>
+            </div>
+<!-- Main Content Wrapper -->
+<div class="main_c">
+    <!-- Tweet Feed -->
+    <div class="feed" id="tweet-feed">
+        <!-- Tweets will be dynamically added here -->
+    </div>
+    
+    <!-- Trending Topics -->
+    <div class="trending">
+        <h3>Trending</h3>
+        <ul>
+            <li>#JavaScript</li>
+            <li>#WebDev</li>
+            <li>#100DaysOfCode</li>
+        </ul>
+    </div>
+</div>
+
+    
+    <script src="static/index.js"></script>
+</body>
+</html>
